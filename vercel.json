@@ -1,0 +1,15 @@
+{
+  "rewrites": [],
+  "redirects": [
+    {
+      "source": "/auth/:path*",
+      "destination": "https://rotahr.com/auth/:path*",
+      "permanent": false
+    },
+    {
+      "source": "/dashboard",
+      "destination": "https://rotahr.com/dashboard",
+      "permanent": false
+    }
+  ]
+}
